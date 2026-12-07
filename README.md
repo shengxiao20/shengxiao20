@@ -13,12 +13,12 @@
 
  ## Featured npm packages
 
- <!-- npm-downloads-updated:start -->Total npm downloads through 2026-11-27 (UTC). Updated via GitHub Actions.<!-- npm-downloads-updated:end -->
+ <!-- npm-downloads-updated:start -->Total npm downloads through 2026-12-06 (UTC). Updated via GitHub Actions.<!-- npm-downloads-updated:end -->
 
  | Package | Description | Downloads |
  | :--- | :--- | ---: |
- | [pi-session-memory](https://www.npmjs.com/package/pi-session-memory) | Session memory tooling for Pi | 6,951 |
- | [pi-native-app](https://www.npmjs.com/package/pi-native-app) | Native app integration for Pi | 3,346 |
- | [pi-pet-reze](https://www.npmjs.com/package/pi-pet-reze) | A Pi pet extension | 1,451 |
+ | [pi-session-memory](https://www.npmjs.com/package/pi-session-memory) | Session memory tooling for Pi | 8,308 |
+ | [pi-native-app](https://www.npmjs.com/package/pi-native-app) | Native app integration for Pi | 3,502 |
+ | [pi-pet-reze](https://www.npmjs.com/package/pi-pet-reze) | A Pi pet extension | 1,499 |
 
  > Building, learning, and sharing—one project at a time.
